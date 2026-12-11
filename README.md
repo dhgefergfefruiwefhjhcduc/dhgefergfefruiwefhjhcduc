@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Full-stack+Developer;Building+with+React+%2B+Next.js;Shipping+ML%2C+CV+%26+GenAI+into+real+apps;Author+of+mlforgex+-+10k%2B+downloads" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Full-stack+Developer;Building+with+React+%2B+Next.js;Shipping+ML%2C+CV+%26+GenAI+into+real+apps;Author+of+mlforgex+-+13k%2B+downloads" />
   </a>
 </p>
 
@@ -31,7 +31,7 @@ I'm a Computer Science (Data Science) student at **VIT Vellore**, building full-
 I like the layer where engineering meets a model: taking something that works in a notebook and turning it into a dashboard, an API, or a package someone else can actually install and use.
 
 - 🎓 B.Tech, Computer Science (Data Science) — VIT Vellore · **CGPA 9.11**
-- 📦 Author of **mlforgex**, an open-source ML package with **10,000+ downloads** on PyPI
+- 📦 Author of **mlforgex**, an open-source ML package with **13k+ downloads** on PyPI
 - 🏅 Oracle Cloud Infrastructure (OCI) Data Science Professional (2026–2028)
 - 🧑‍💻 Junior Core Developer @ **CodeChef VIT** — dev, mentorship & technical initiatives
 - 🔭 Currently exploring Agentic AI and LangGraph-based systems
@@ -133,7 +133,7 @@ I like the layer where engineering meets a model: taking something that works in
 
 **Concepts**
 <br>
-`OOP` `Data Analysis` `Machine Learning` `Deep Learning` `NLP` `Computer Vision` `GenAI` `Agentic AI`
+`OOP` `Data Analysis` `Machine Learning` `Deep Learning` `NLP` `Computer Vision` `GenAI` `Agentic AI` `LLM Evaluation`
 
 </td>
 </tr>
@@ -144,6 +144,17 @@ I like the layer where engineering meets a model: taking something that works in
 ### 🚀 Top Projects
 
 <table>
+<tr>
+<td width="100%">
+
+**RepoLab AI – Intelligent Codebase Explorer & AI-Powered Repository Assistant**  ·  [`Website`](https://repolabai.vercel.app/)
+<br>
+An AI-powered desktop application that helps developers understand, navigate, and explore unfamiliar codebases without manually digging through files. Supports GitHub repository and ZIP imports, enabling intelligent codebase analysis, semantic search, and context-aware AI-powered Q&A to understand functions, file relationships, dependencies, and project architecture. Features repository visualization, conversational history, persistent context-aware memory, and detailed AI-generated explanations with PDF export. Built with a local-first architecture, allowing developers to analyze repositories through multiple AI providers, including OpenAI, Gemini, Groq, and OpenRouter, all through an intuitive desktop interface.
+<br><br>
+`Python` `Flask` `Next.js` `Electron` `AI` `LLMs` `Semantic Search` `Code Analysis` `SQLite` `React`
+</td>
+</tr>
+
 <tr>
 <td width="100%">
 
@@ -158,7 +169,7 @@ An AI-powered traffic command center that finds illegal parking hotspots and tel
 <tr>
 <td width="100%">
 
-**📦 mlforgex** — Open-Source ML Package · **10,000+ downloads**  ·  [`PyPI Docs`](https://pypi.org/project/mlforgex/)
+**📦 mlforgex** — Open-Source ML Package · **13k+ downloads**  ·  [`PyPI Docs`](https://pypi.org/project/mlforgex/)
 <br>
 A published Python package (PyPI) wrapping 10+ classification, regression, and sentiment-analysis algorithms behind a simple, automated interface. Preprocessing and encoding pipelines are handled automatically, cutting manual data-prep effort by roughly **60%**, and built-in feature-importance visualizations make the underlying models interpretable instead of a black box. Shipped with GitHub Actions for automated testing and versioned releases.
 <br><br>
